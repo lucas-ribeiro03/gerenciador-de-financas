@@ -84,7 +84,7 @@ Toda implementação deve seguir:
 1. Criar teste
 2. Executar teste
 3. Confirmar falha esperada
-4. Implementar código mínimo
+4. Implementar o mínimo necessário
 5. Executar testes novamente
 6. Refatorar se necessário
 7. Só então seguir para próxima feature

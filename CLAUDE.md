@@ -117,6 +117,27 @@ Nunca sobrescrever arquivos existentes sem explicar:
 
 ---
 
+## Regra de commits
+
+Sempre quando for pedido para commitar algo, usar as regras abaixo como prefixo.
+
+- feat: Introduz uma nova funcionalidade (equivale ao minor no versionamento semântico).
+- fix: Corrige um bug (equivale ao patch no versionamento semântico).
+- docs: Alterações apenas na documentação, como README ou comentários.
+- style: Mudanças de formatação, ponto e vírgula, espaços, que não afetam a lógica.
+- refactor: Alterações de código que não corrigem bugs nem adicionam funcionalidades (melhoria estrutural).
+- perf: Alterações visando melhoria de desempenho.
+- test: Adição ou correção de testes existentes.
+- chore: Tarefas de manutenção, atualização de dependências ou build, sem alterar o código fonte.
+- build: Mudanças no sistema de build ou dependências externas.
+- ci: Alterações nos arquivos de configuração de Integração Contínua (CI).
+
+Nunca commitar todos os arquivos de uma vez, sempre passar em todos os arquivos que estejam marcados como UNTRACKED ou MODIFIED, e ver quais foram as mudanças feitas neles.
+
+Nunca dar push, sempre perguntar antes.
+
+---
+
 # Stack
 
 ## Core
